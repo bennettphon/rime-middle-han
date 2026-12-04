@@ -2,7 +2,7 @@
 
 Middle Chinese input methods for the [Rime](https://rime.im/) input method engine, based on the phonological system of the *Qieyun* 切韻.
 
-This repository is a revised version of [rime-middle-chinese](https://github.com/biopolyhedron/rime-middle-chinese) by polyhedron (古韻), who designed the romanization, the dictionary, and the three-key scheme, with contributions to the latter by Lely. The revised version is maintained by Bennett Hon.
+This repository is a modified and expanded version of [rime-middle-chinese](https://github.com/biopolyhedron/rime-middle-chinese) by polyhedron (古韻), who designed the romanization, the dictionary, and the three-key scheme, with contributions to the latter by Lely. This version is maintained by Bennett Hon.
 
 ## Contents
 
@@ -30,7 +30,7 @@ This repository is a revised version of [rime-middle-chinese](https://github.com
 Changes relative to the original:
 
 - Added the level-tone reading *kren* of 間.
-- Corrected a spelling rule in the three-key scheme (*thr'et* → *thr'ek*), so that 𥛚 and 𣤩 can be entered with three keys.
+- Adjusted a spelling rule in the three-key scheme (*thr'et* → *thr'ek*), so that 𥛚 and 𣤩 can be entered with three keys.
 - Added the rising-tone reading *kiengx* of 竟, after the *Jiyun* 集韻 (舉影切, homophonous with 景), where it is glossed as equivalent to 境 'border'.
 
 ## Contact

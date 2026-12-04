@@ -7,6 +7,7 @@ schema:
   version: "2014.04.30"
   author:
     - 古韻 <biopolyhedron@gmail.com>
+    - "Bennett Hon <bennett.hon [at] mail.utoronto.ca> (modified version)"
   description: |
     採用《廣韻》音系的中古漢語拼音，亦稱「古韻羅馬字」。
     韻典網·廣韻 http://ytenx.org/kyonh/

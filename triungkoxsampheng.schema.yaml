@@ -8,6 +8,7 @@ schema:
   author:
     - "polyhedron <biopolyhedron@gmail.com>"
     - "Lely <fourseasons4ji@gmail.com>"
+    - "Bennett Hon <bennett.hon [at] mail.utoronto.ca> (modified version)"
   description: | 
     中古漢語三拼，採用《廣韻》音系的中古漢語三拼， 每個字第一碼爲聲母、第二碼爲介音和主元音、第三碼爲韻尾和聲調。 鍵盤圖見http://vdisk.weibo.com/s/aNz6u
     詞庫使用zyenpheng.dict.yaml（中古全拼的詞庫，以共享詞彙）

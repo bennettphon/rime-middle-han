@@ -27,11 +27,7 @@ This repository is a modified and expanded version of [rime-middle-chinese](http
 
 ## Revisions
 
-Changes relative to the original:
-
-- Added the level-tone reading *kren* of 間.
-- Adjusted a spelling rule in the three-key scheme (*thr'et* → *thr'ek*), so that 𥛚 and 𣤩 can be entered with three keys.
-- Added the rising-tone reading *kiengx* of 竟, after the *Jiyun* 集韻 (舉影切, homophonous with 景), where it is glossed as equivalent to 境 'border'.
+Changes relative to the original, with the readings of added characters and words, are listed in [CHANGELOG.md](CHANGELOG.md).
 
 ## Contact
 
